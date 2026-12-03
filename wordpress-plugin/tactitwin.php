@@ -8,6 +8,9 @@
  * Text Domain: tactitwin
  * Domain Path: /languages
  * Requires PHP: 8.1
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+ * Copyright (C) 2026 Eduardo Yauri
  */
 
 if ( ! defined( 'ABSPATH' ) ) {

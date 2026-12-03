@@ -328,3 +328,11 @@ Development flows through feature branches and pull requests into `main`, with a
 ## Status
 
 Active coach-usable MVP development. The current product spans canonical imported-match targeting, a shared per-user match-centric planning context, pre-match tactical analysis, deterministic multi-response tactical comparison, explicit multi-branch match-state preparation, one unified coach-facing Tactical Twin Lab, lineup decision support, contingency planning, a printable and exact-fixture-bindable Match-Day Staff Brief, immutable staff-approved pre-match snapshots, fixture-scoped structural preapproval version diffs, immutable approval revision lineage, stale-review protection, direct Live Session handoff, explicit live staff observation, persistent match-day audit trails, full-match and time-aligned post-match evidence, before/after transition review, explicit context/confounder annotations, immutable post-match staff sign-off, signed-review-aware historical learning, a cross-match intervention memory, exact-context precedent retrieval, precedent-aware Match Plan / Plan A/B/C evidence, evidence-quality calibration, transparent opponent-context similarity, auditable evidence-suitability ranking, deterministic ranking-robustness diagnostics, compact staff-facing evidence decision briefs and explicit evidence-conflict signals.
+
+## License / Licencia
+
+Copyright (C) 2026 Eduardo Yauri.
+
+Original TactiTwin software and documentation are licensed under the GNU General Public License, version 2 or (at your option) any later version (SPDX: `GPL-2.0-or-later`). See [LICENSE](LICENSE). Third-party materials retain their own licenses and notices. External football data, datasets, APIs and trademarks are not relicensed by this notice; their respective terms and attribution requirements apply.
+
+El software y la documentación originales de TactiTwin se distribuyen bajo la Licencia Pública General de GNU, versión 2 o (a tu elección) cualquier versión posterior. Los materiales de terceros conservan sus propias licencias y avisos. Los datos futbolísticos externos, las API y las marcas quedan sujetos a sus condiciones y requisitos de atribución respectivos.
