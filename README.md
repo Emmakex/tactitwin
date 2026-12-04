@@ -1,5 +1,14 @@
 # TactiTwin
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** Football tactical intelligence and reproducible match-scenario simulation.
+>
+> **ES:** Inteligencia táctica de fútbol y simulación reproducible de escenarios de partido.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 **Football Tactical Intelligence & Match Simulation**
 
 TactiTwin is a football tactical analysis and match-scenario simulation project. The first deliverable is a WordPress plugin that consumes public/open football data, normalizes it into an internal model, and turns it into reproducible tactical analysis, scenario simulations and match-plan recommendations for coaches and players.
